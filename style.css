@@ -1,0 +1,160 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(-45deg, #ff868a, #88dc6c, #47e0eb, #943be7);
+    background-size: 400% 400%;
+    animation: gradientBG 15s ease infinite;
+    min-height: 100vh;
+    margin: 0;
+}
+
+@keyframes gradientBG {
+    0% {background-position: 0% 50%;}
+    50% {background-position: 100% 50%;}
+    100% {background-position: 0% 50%;}
+}
+
+
+
+/* Header */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 50px;
+    background: linear-gradient(to right, #c9c9c9, #6174e2, #c9cbce);
+}
+
+.logo {
+    color: rgb(248, 207, 24);
+    font-size: 22px;
+}
+
+nav a {
+    color: rgb(82, 68, 237);
+    margin-left: 20px;
+    text-decoration: none;
+}
+
+nav a:hover {
+    color: orange;
+}
+
+/* Home */
+.home {
+    display: flex;
+    align-items: center;
+    padding: 50px;
+    background-color: rgb(103, 80, 255);
+}
+
+.home-left img {
+    width: 300px;
+    height: 300px;
+    border-radius: 50%;
+    border: 5px solid orange;
+
+    
+}
+
+
+about-me {
+    display: flex;
+    align-items: center;
+    padding: 50px;
+    background-color: white;
+}
+
+
+.home-right {
+
+    margin-left: 50px;
+}
+
+.home-right h1 {
+    font-size: 35px;
+    background-color: #00e4d5;
+    width: 100%;
+    padding: 10px;
+    border-radius: 51px;
+}
+
+.btn {
+    display: inline-block;
+    margin-top: 0px;
+    padding: 10px 20px;
+    background-color: orange;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+.btn1 {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 10px 20px;
+    background-color: #0742cd;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+.btn2 {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 10px 20px;
+    background-color: #0742cd;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+/* Sections */
+section {
+    padding: 50px;
+}
+
+h2 {
+    margin-bottom: 20px;
+}
+
+/* Skills */
+.skills-box {
+    display: flex;
+    gap: 70px;
+    flex-wrap: wrap;  /* for mobile view */
+    margin-top: 60px;
+    border-radius: 10px; /*delete*/
+}
+
+.skills-box div {
+    text-align: center;
+    background-color: #ffffff;
+    border-radius: 10px;
+}
+
+.skills-box img {
+    width: 160px;      /* adjust size */
+    height: 160px;     /* adjust size */
+    object-fit: contain;
+}
+
+.skills-box p {
+    margin-top: 10px;
+    font-weight: bold;
+    color: #0742cd;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 15px 50px;
+    background: linear-gradient(to right, #c9c9c9, #6174e2, #c9cbce);
+    color: black;
+}
